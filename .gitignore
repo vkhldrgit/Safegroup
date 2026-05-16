@@ -41,3 +41,11 @@ app-example
 # generated native folders
 /ios
 /android
+
+
+node_modules/
+__pycache__/
+*.pyc
+.env
+.venv/
+.DS_Store
